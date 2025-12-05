@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation </title>
+    <style>
+        body{
+            background-color: rgba(253, 184, 253, 0.808);
+        }
+        h1{
+            font-size: 3rem;
+            color: purple;
+            text-align: center;
+            margin-left: 20rem;
+            width:20rem ;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                 /*--Animation--*/
+            animation-name:h1 ;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+      
+        }
+                @keyframes movetext {
+            from{
+                
+                transform:  translate(0px);
+
+            }
+            to{
+                transform: translate(800px);
+
+            }
+        }
+        .box{
+            width: 20rem;
+            height: 20rem;
+            box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+            background-color: rgb(97, 6, 77);
+            border-radius: 10px;
+            margin-left: 3rem;
+            margin-top: 4rem;
+            border: 2px solid rgb(236, 178, 236);
+
+            /*--Animation--*/
+            animation-name: movebox;
+            animation-duration: 9s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-play-state: running;
+        }
+        @keyframes movebox {
+            from{
+                border-radius: 30%;
+                transform:  translate(0px);
+                background: url(./istockphoto-871030872-612x612.jpg);
+            }
+            to{
+                border-radius: 50%;
+                height: 30rem;
+                width: 30rem;
+                transform: translate(800px);
+                background: url(./software-developer-6521720_1280\ \(1\).webp);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="h1">Box-Animation</h1>
+     <div class="box">
+         
+     </div>
+</body>
+</html>

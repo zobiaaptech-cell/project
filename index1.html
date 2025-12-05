@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+     .box-1{
+        width: 200px;
+        height: 200px;
+        background-color: rgb(114, 72, 16);
+        position: absolute;
+        left: 50px;
+        top: 50px;
+        z-index: 1;
+        border-radius: 20%;
+                         /*--Animation--*/
+            animation-name: movebox ;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+      
+        }
+                @keyframes movetext {
+            from{
+                
+                transform:translateY(0);
+
+
+            }
+            to{
+                transform: translateY(-100px);
+
+            }
+        }
+          .box-2{
+        width: 200px;
+        height: 200px;
+        background-color: rgb(201, 138, 80);
+        position: absolute;
+        left: 100px;
+        top: 100px;
+        z-index: 2;
+        border-radius: 40%;
+     }
+          .box-3{
+        width: 200px;
+        height: 200px;
+        background-color: rgb(214, 172, 118);
+        position: absolute;
+        left: 150px;
+        top: 150px;
+        z-index: 3;
+        border-radius: 60%;
+     }
+          .box-4{
+        width: 200px;
+        height: 200px;
+        background-color: rgb(255, 213, 157);
+        position: absolute;
+        left: 200px;
+        top: 200px;
+        z-index: 4;
+        border-radius: 80%;
+     }
+     
+    </style>
+</head>
+<body>
+    <div class="box-1"></div>
+    <div class="box-2"></div>
+    <div class="box-3"></div>
+    <div class="box-4"></div>
+</body>
+</html>
